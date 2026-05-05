@@ -1,0 +1,79 @@
+body{
+    margin: 0;
+}
+.animasi{
+    background: linear-gradient(180deg, #F2EAE0, #9B8EC7);
+    height: 600px;
+    width: 100%;
+}
+.animasi div{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    background-color: #162E93;
+    border-radius: 50%;
+}
+.animasi div:nth-child(1){
+    top: 0%;
+    left: 10%;
+    animation: jatuh 6s infinite;
+}
+.animasi div:nth-child(2){
+    top: 0%;
+    left: 20%;
+    animation: jatuh 5s infinite;
+}
+.animasi div:nth-child(3){
+    top: 0%;
+    left: 30%;
+    animation: jatuh 3s infinite;
+}
+.animasi div:nth-child(4){
+    top: 0%;
+    left: 40%;
+    animation: jatuh 2s infinite;
+}
+.animasi div:nth-child(5){
+    top: 0%;
+    left: 50%;
+    animation: jatuh 5s infinite;
+}
+.animasi div:nth-child(6){
+    top: 0%;
+    left: 60%;
+    animation: jatuh 6s infinite;
+}
+.animasi div:nth-child(7){
+    top: 0%;
+    left: 70%;
+    animation: jatuh 7s infinite;
+}
+.animasi div:nth-child(8){
+    top: 0%;
+    left: 80%;
+    animation: jatuh 3s infinite;
+}
+.animasi div:nth-child(9){
+    top: 0%;
+    left: 90%;
+    animation: jatuh 5s infinite;
+}
+.animasi div:nth-child(10){
+    top: 0%;
+    left: 0%;
+    animation: jatuh 1s infinite;
+}
+@keyframes jatuh{
+    0%{
+        transform: translateY(0%);
+    }
+    50%{
+        transform: translateX(20%);
+    }
+    80%{
+        transform: translateX(35%);
+    }
+    100%{
+        transform: translateY(600px);
+    }
+}
